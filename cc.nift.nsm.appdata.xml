@@ -97,4 +97,11 @@
     <release version="1.1" date="2019-08-17" />
     <release version="1.0" date="2019-08-07" />
   </releases>
+  <keywords>
+    <keyword>cli</keyword>
+    <keyword>website generator</keyword>
+    <keyword>site builder</keyword>
+    <keyword>static site creator</keyword>
+    <keyword>dynamic site creator</keyword>
+  </keywords>
 </component>
